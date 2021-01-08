@@ -4,7 +4,7 @@
 ## Power Series 
 Let
 
- N =  { 0, 1, 2, ...  }.  
+<p align=center> N =  { 0, 1, 2, ...  }.   </p>
 
-A <b> sequence </b> in a set X is a [function](function) defined on  N with values in X. 
+We consider  a  [sequence](sequence)   with values in a field F.
 
