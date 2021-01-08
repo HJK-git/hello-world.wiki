@@ -8,7 +8,7 @@ Let
 
 We consider  a  [sequence](sequence)  
 <p align=center> (a<sub>0</sub>, a<sub>1</sub>, a<sub>2</sub>, ... ) </p>
- with values in a [field](field) F.
+ with values in a  [field](field) F.
 
 We write this sequence as
 <p align=center> 
