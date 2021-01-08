@@ -1,0 +1,1 @@
+A <b>function</b> is a subset of the product AxB of two sets A and B such that for any  a in A, there exists a b in B such that  (a,b) is in f.
