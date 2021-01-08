@@ -1,1 +1,8 @@
-A <b>function</b> is a subset of the product AxB of two sets A and B such that for any  a in A, there exists a b in B such that  (a,b) is in f.
+# Function
+
+A <b>function</b> is an ordered  pair of sets X and Y and a subset of the product X x Y of   X and Y such that for any  x in X, there exists a  unique y in Y such that  (x,y) is in f. 
+
+In this case, we write  
+f(x) = y.
+
+X is called the <em> domain </em> of $f, and Y is called the <em>codomain</em> of f.
