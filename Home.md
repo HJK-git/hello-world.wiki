@@ -1,7 +1,5 @@
-# Power Series
+# Hellow World
 
-Let
 
- N =  { 0, 1, 2, ...  }.  
+[Power Series](Power Series)
 
-A <b> sequence </b> in a set X is a [function](function) defined on  N with values in X. 
