@@ -1,7 +1,7 @@
 # Hellow World
 
 
-## Power Series 
+## Power Series (거급제곱 합수열)
 Let
 
 <p align=center> N =  { 0, 1, 2, ...  }.   </p>
